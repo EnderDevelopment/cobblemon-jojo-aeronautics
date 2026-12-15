@@ -1,0 +1,10 @@
+item.stand_arrow=Stand Arrow
+item.requiem_disc=Requiem Disc
+item.cog_controller=Cog Controller
+item.cog_core=Cog Core
+item.stand_weapon=Stand Gauntlet
+item.cog_blade=Cog Blade
+entity.menacing:stand_requiem=Requiem Stand
+entity.menacing:stand_golem=Cog Golem
+entity.menacing:stand_arrow_wraith=Stand Arrow Wraith
+entity.menacing:cog_creeper=Cog Creeper

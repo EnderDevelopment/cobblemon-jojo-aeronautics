@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "menacing_realms",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "stand_arrow": { "textures": "textures/items/stand_arrow" },
+    "requiem_disc": { "textures": "textures/items/requiem_disc" },
+    "cog_controller": { "textures": "textures/items/cog_controller" },
+    "cog_core": { "textures": "textures/items/cog_core" },
+    "stand_weapon": { "textures": "textures/items/stand_weapon" },
+    "cog_blade": { "textures": "textures/items/cog_blade" }
+  }
+}

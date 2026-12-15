@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "menacing:stand_weapon",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "stand_weapon" } },
+      "minecraft:display_name": { "value": "Stand Gauntlet" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:glint": true,
+      "minecraft:durability": { "max_durability": 1200 },
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": 9
+    }
+  }
+}

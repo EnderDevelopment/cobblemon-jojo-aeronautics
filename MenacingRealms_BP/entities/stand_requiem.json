@@ -1,0 +1,40 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "menacing:stand_requiem",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_marked_variant": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["monster", "boss", "stand"] },
+      "minecraft:health": { "value": 300, "max": 300 },
+      "minecraft:movement": { "value": 0.35 },
+      "minecraft:attack": { "damage": 14 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:navigation.walk": { "can_walk_over_lava": true },
+      "minecraft:despawn": { "despawn_from_distance": false },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false },
+      "minecraft:loot": { "table": "loot_tables/entities/stand_requiem.json" },
+      "minecraft:experience_reward": { "on_death": "250" },
+      "minecraft:behavior.melee_attack": {
+        "priority": 1,
+        "speed_multiplier": 1.3,
+        "track_target": true
+      },
+      "minecraft:behavior.random_stroll": { "priority": 6, "speed_multiplier": 0.8 },
+      "minecraft:behavior.look_at_player": { "priority": 7, "look_distance": 12 },
+      "minecraft:behavior.hurt_by_target": { "priority": 2 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 3,
+        "must_see": true,
+        "within_radius": 32,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 32 }
+        ]
+      }
+    }
+  }
+}

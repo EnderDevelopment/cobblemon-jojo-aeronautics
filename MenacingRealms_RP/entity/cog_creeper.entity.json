@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "menacing:cog_creeper",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/cog_creeper" },
+      "geometry": { "default": "geometry.creeper" },
+      "render_controllers": ["controller.render.creeper"]
+    }
+  }
+}

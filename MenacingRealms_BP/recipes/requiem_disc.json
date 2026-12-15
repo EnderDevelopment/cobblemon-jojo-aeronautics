@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "menacing:requiem_disc_recipe" },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      { "item": "menacing:stand_arrow" },
+      { "item": "menacing:cog_core" },
+      { "item": "diamond" },
+      { "item": "gold_ingot" }
+    ],
+    "result": { "item": "menacing:requiem_disc", "count": 1 }
+  }
+}

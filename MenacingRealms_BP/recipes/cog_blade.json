@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "menacing:cog_blade_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [" C ", " C ", " S "],
+    "key": {
+      "C": { "item": "menacing:cog_core" },
+      "S": { "item": "iron_ingot" }
+    },
+    "result": { "item": "menacing:cog_blade", "count": 1 }
+  }
+}

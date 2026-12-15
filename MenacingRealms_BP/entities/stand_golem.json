@@ -1,0 +1,34 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "menacing:stand_golem",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_marked_variant": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["monster", "boss", "stand"] },
+      "minecraft:health": { "value": 180, "max": 180 },
+      "minecraft:movement": { "value": 0.28 },
+      "minecraft:attack": { "damage": 10 },
+      "minecraft:knockback_resistance": { "value": 0.9 },
+      "minecraft:despawn": { "despawn_from_distance": false },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": true },
+      "minecraft:loot": { "table": "loot_tables/entities/stand_golem.json" },
+      "minecraft:experience_reward": { "on_death": "120" },
+      "minecraft:behavior.melee_attack": { "priority": 1, "track_target": true },
+      "minecraft:behavior.random_stroll": { "priority": 6 },
+      "minecraft:behavior.hurt_by_target": { "priority": 2 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 3,
+        "must_see": true,
+        "within_radius": 24,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 24 }
+        ]
+      }
+    }
+  }
+}

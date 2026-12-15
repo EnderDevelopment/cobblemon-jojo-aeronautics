@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "menacing:cog_core_recipe" },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      { "item": "iron_ingot" },
+      { "item": "redstone" },
+      { "item": "copper_ingot" }
+    ],
+    "result": { "item": "menacing:cog_core", "count": 2 }
+  }
+}

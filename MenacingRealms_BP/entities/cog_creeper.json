@@ -1,0 +1,31 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "menacing:cog_creeper",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["monster", "cog"] },
+      "minecraft:health": { "value": 25, "max": 25 },
+      "minecraft:movement": { "value": 0.25 },
+      "minecraft:attack": { "damage": 8 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": true },
+      "minecraft:loot": { "table": "loot_tables/entities/cog_creeper.json" },
+      "minecraft:experience_reward": { "on_death": "10" },
+      "minecraft:behavior.melee_attack": { "priority": 1, "track_target": true },
+      "minecraft:behavior.random_stroll": { "priority": 6 },
+      "minecraft:behavior.hurt_by_target": { "priority": 2 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 3,
+        "must_see": true,
+        "within_radius": 16,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 16 }
+        ]
+      }
+    }
+  }
+}
